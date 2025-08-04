@@ -1,0 +1,167 @@
+/* global style */
+*{
+    margin: 0;
+    padding: 0;
+}
+/* Default: dark mode */
+body{
+    background: #222;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/* Light mode */
+body.light-mode {
+    background-color: #e1dfdf;
+    color: #111;
+}
+
+#modeToggle{
+    cursor: pointer;
+}
+
+/* style all  */
+.crud{
+    width: 80%;
+    margin: auto;
+}
+/* style head */
+.head{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+.head-title{
+    display: flex;
+    justify-content: center;
+}
+/* style all inputs */
+input{
+    width: 100%;
+    height: 30px;
+    outline: none;
+    border: none;
+    background: #111;
+    margin: 4px 0;
+    border-radius: 4px;
+    padding: 4px;
+    color: #fff;
+}
+body.light-mode input{
+    background: #c5c1c1;
+    color: #000000;
+}
+input:focus{
+    background: #000;
+    transform: scale(1.1);
+}
+/* style inside inputs div */
+.price input{
+    width: 20%;
+}
+.input-warning {
+    border: 2px solid red;
+}
+/* style total [small] */
+#total{
+    background: #a00d02;
+    padding: 5px 2px;
+    border-radius: 4px;
+}
+body.light-mode #total{
+    background: #cba09d;
+    color: white;
+}
+
+#total::before{
+    content: 'Total: ';
+}
+/* end inputs */
+
+button{
+    width: 100%;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+    background: #470053;
+    color: #fff;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+body.light-mode button{
+     background: #84448f;
+}
+button:hover{
+    background: #621170;
+    letter-spacing: 1px;
+}
+body.light-mode button:hover{
+    background: #dc96e8;
+}
+
+
+/* style outputs */
+/* search */
+.btnSearch{
+    display: flex;
+    justify-content: space-between;
+
+}
+.btnSearch button{
+    width: 45%;
+}
+
+#deleteAll{
+    margin: 20px 0;
+}
+
+/* tables */
+table{
+    width: 100%;
+    text-align: center;
+}
+table th{
+    text-transform: uppercase;
+}
+th,td{
+    padding: 5px;
+}
+
+/* responsive */
+@media (max-width: 812px){
+  .crud {
+    width: 95%;
+    padding: 10px;
+  }
+
+  input, button {
+    width: 100%;
+  }
+
+  .price input {
+    width: 30%;
+    margin: 1%;
+  }
+
+  .btnSearch {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btnSearch button {
+    width: 100%;
+  }
+
+  table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+  }
+
+  table th, table td {
+    min-width: 100px;
+  }
+}
+
+
+
+
